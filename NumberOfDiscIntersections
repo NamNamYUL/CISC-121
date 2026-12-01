@@ -1,0 +1,7 @@
+def Discintersections(A):
+  count = 0
+  for J in range((len(A) - 1)):
+    for i in range (1,len(A)-J):
+      if J + A[J] >= J+i - A[J+i]:
+        count += 1
+  return count
