@@ -1,0 +1,10 @@
+def Absdistinct(A):
+  if len(A) == 1:
+     return 1
+  B = [abs(x) for x in A]
+  C = sorted(B)
+  count = 1
+  for i in range (len(A)-1):
+      if C[i] != C[i+1]:
+        count += 1
+  return count
