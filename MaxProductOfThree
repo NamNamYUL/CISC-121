@@ -1,0 +1,4 @@
+def Maxprodofthree(A):
+  B = sorted(A)
+  result = B[len(A) - 1] * B[len(A) - 2] * B[len(A) - 3]
+  return result
