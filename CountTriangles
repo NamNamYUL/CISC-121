@@ -1,0 +1,12 @@
+def Counttriangles(A):
+    if len(A) < 3:
+        return 0
+    B = sorted(A)
+    count = 0
+    for i in range(len(B) - 2):
+        C = i + 2
+        for j in range(i + 1, len(B) - 1):
+            while C < len(B) and B[i] + B[j] > B[C]:
+                C += 1
+            count += C - j - 1
+    return count
